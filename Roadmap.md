@@ -1,4 +1,4 @@
-This is the list of features and changes that should be implement someday, and when they're planned to.
+This is the list of features and changes that should be implemented in spades-server.
 
 **v0.1:**
  * Make all commands search for players using IDs only
@@ -9,6 +9,7 @@ This is the list of features and changes that should be implement someday, and w
  * ~~Add docker support~~ *(done)*
  * Add localization support to the default scripts
  * Add an official docker image
+ * Refactor the code *(Partially done)*
 
 **v0.2:**
 (nothing yet)
