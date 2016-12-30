@@ -11,13 +11,13 @@ This is the list of features and changes that should be implemented in spades-se
  * Add an official docker image
  * Refactor the code *(Partially done)*
 
-**v0.2:**
+**v0.2:**<br>
 (nothing yet)
 
 **Someday:**
  * 0.76 support
- * Linux packaging
+ * Linux packaging (.deb and AUR)
  * Ability to use as pip module
 
-**Maybe someday: (aka Suggestion box)**
+**Maybe someday:** (aka Suggestion box)<br>
 (nothing yet)
