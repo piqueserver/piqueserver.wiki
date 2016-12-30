@@ -1,6 +1,6 @@
 This is the list of features and changes that should be implement someday, and when they're planned to.
 
-**0.1"**
+**0.1:**
  * Add anti-hacking support
  * Add a complete Wiki
  * Add new scripts
