@@ -10,6 +10,7 @@ This is the list of features and changes that should be implemented in spades-se
  * Add localization support to the default scripts
  * Add an official docker image
  * Refactor the code *(Partially done)*
+ * Make the license information a lot clearer
 
 **v0.2:**<br>
 (nothing yet)
