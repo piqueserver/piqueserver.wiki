@@ -1,7 +1,8 @@
 This is the list of features and changes that should be implemented in spades-server.
 
 **v0.1:**
- * Make all commands search for players using IDs only
+ * ~~Make all commands search for players using IDs only~~ *(cancelled)*
+ * Block players whose names start with #
  * Add anti-hacking support
  * Add a complete Wiki
  * Add new scripts
