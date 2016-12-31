@@ -6,9 +6,19 @@ Also, spades-server is undergoing development, so information might be outdated.
 ## Important wiki pages
  * [[Roadmap]]
  * [[Building]] - *(linux only)*
- * [[Docker]]
+ * [[Changelog]]
+ * [[License]]
 
 ## General information
  * [[Directory Structure]]
  * [[Configuration]] 
+ * [[Scripts]]
  * [[Scripting APIs]]
+
+## Other
+ * [[Docker]]
+
+## Contributing
+ * [[Contributing (user)]]
+ * [[Contributing (developer)]]
+ * [[Contributing (translator)]]
