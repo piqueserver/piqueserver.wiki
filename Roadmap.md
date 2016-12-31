@@ -7,9 +7,9 @@ This is the list of features and changes that should be implemented in spades-se
  * Add a complete Wiki
  * Add new scripts
    * Ideas are welcome
- * ~~Add docker support~~ *(done)*
+ * ~~Add docker support~~ *(done)* [See also [#8](https://github.com/feikname/spades-server/issues/8)]
  * Add localization support to the default scripts
- * Add an official docker image
+ * Add an official docker image [See also [#8](https://github.com/feikname/spades-server/issues/8)]
  * Refactor the code *(Partially done)*
  * Make the license information a lot clearer
 
