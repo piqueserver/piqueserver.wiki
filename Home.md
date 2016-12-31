@@ -5,6 +5,7 @@ Also, spades-server is undergoing development, so information might be outdated.
 
 ## Important wiki pages
  * [[Roadmap]]
+ * [[Building]] - *(linux only)*
  * [[Docker]]
 
 ## General information
