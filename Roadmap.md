@@ -22,4 +22,4 @@ This is the list of features and changes that should be implemented in spades-se
  * Ability to use as pip module
 
 **Maybe someday:** (aka Suggestion box)<br>
-(nothing yet)
+ * Handshake for extended 0.75 support between client and server, enabling more features?
