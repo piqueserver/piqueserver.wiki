@@ -7,3 +7,5 @@ patches for pyenet: `receiveCallback`, `Socket.send` and misc (`Peer.__hash__`, 
 Pyenet as a package: https://pypi.python.org/pypi/pyenet https://github.com/swalladge/pyenet
 
 Patches are in `pyenet/pyspades-*.patch`
+
+Links: https://github.com/lsalzman/enet
