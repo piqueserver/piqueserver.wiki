@@ -4,6 +4,8 @@ patches for enet: `receiveCallback` only
 
 patches for pyenet: `receiveCallback`, `Socket.send` and misc (`Peer.__hash__`, `Address.host` behaviour)
 
+The need in patch is not needed since Enet 1.3.6 because that's the version they've implemented intercept callback in 
+
 Pyenet as a package: https://pypi.python.org/pypi/pyenet https://github.com/swalladge/pyenet
 
 Patches are in `pyenet/pyspades-*.patch`
