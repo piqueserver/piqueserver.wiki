@@ -10,6 +10,7 @@ Also, spades-server is undergoing development, so information might be outdated.
  * [[License]]
 
 ## General information
+ * [[Installation]]
  * [[Directory Structure]]
  * [[Configuration]] 
  * [[Scripts]]
