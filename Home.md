@@ -7,6 +7,7 @@ Also, spades-server is undergoing development, so information might be outdated.
  * [[Roadmap]]
  * [[Building]] - *(linux only)*
  * [[Changelog]]
+ * [[Known issues]
  * [[License]]
 
 ## General information
