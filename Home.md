@@ -15,9 +15,12 @@ Also, spades-server is undergoing development, so information might be outdated.
  * [[Configuration]] 
  * [[Scripts]]
  * [[Scripting APIs]]
-
-## Other
  * [[Docker]]
+
+## Technical details
+ * [[Technical details: Pyenet merge]]
+ * [[Technical details: Enet]]
+ * [[Technical details: Aimbot detection]]
 
 ## Contributing
  * [[Contributing (user)]]
