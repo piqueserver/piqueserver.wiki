@@ -19,7 +19,7 @@ Also, spades-server is undergoing development, so information might be outdated.
  * [[Docker]]
 
 ## External tools
- * [[aos-to-address]](https://noway421.github.io/aos-to-address/) by noway421 - Convert AoS URIs to their respective IP addresses
+ * [aos-to-address](https://noway421.github.io/aos-to-address/) by noway421 - Convert AoS URIs to their respective IP addresses
 
 ## Technical details
  * [[Technical details: Pyenet merge]]
