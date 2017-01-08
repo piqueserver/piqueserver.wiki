@@ -3,9 +3,8 @@ Welcome to the spades-server wiki!
 This wiki is still in a work-in-progress state, so there is a lot of missing information.<br>
 Also, spades-server is undergoing development, so information might be outdated.
 
-## Important wiki pages
+## About the project
  * [[Roadmap]]
- * [[Building]] - *(linux only)*
  * [[Changelog]]
  * [[Known issues]]
  * [[License]]
@@ -19,10 +18,14 @@ Also, spades-server is undergoing development, so information might be outdated.
  * [[Command-line arguments]]
  * [[Docker]]
 
+## External tools
+ * [[aos-to-address]](https://noway421.github.io/aos-to-address/) by noway421 - Convert AoS URIs to their respective IP addresses
+
 ## Technical details
  * [[Technical details: Pyenet merge]]
  * [[Technical details: Enet]]
  * [[Technical details: Aimbot detection]]
+ * [[Technical details: AoS 0.75 protocol]]
 
 ## Contributing
  * [[Contributing (user)]]
