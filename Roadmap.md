@@ -1,4 +1,4 @@
-See also:[Projects](https://github.com/piqueserver/piqueserver/projects)
+See also: [Projects](https://github.com/piqueserver/piqueserver/projects)
 
 **Someday:**
  * 0.76 support
