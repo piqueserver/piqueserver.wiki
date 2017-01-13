@@ -13,6 +13,7 @@ This is the list of features and changes that should be implemented in spades-se
  * Add new scripts
    * Ideas are welcome
  * Add localization support to the default scripts
+ * Add tests
 
 **Someday:**
  * 0.76 support
