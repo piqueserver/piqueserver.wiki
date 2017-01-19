@@ -18,7 +18,7 @@ Any code which does not follow the requirements below have chances of **not bein
 ## Work-flow recommendations
  * Get yourself comfortable with `git` from command-line, it allows you to do things that some GUIs can't
  * Follow the below instructions for commit messages
-   * No more than 50 characters of length
+   * No more than 70 characters of length
    * Start with capital letter
    * Describe an action, in imperative form
    * **e.g.:** `Implement anti-cheating optimizations`
