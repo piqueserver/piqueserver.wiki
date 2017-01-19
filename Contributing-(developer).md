@@ -9,11 +9,12 @@ Any code which does not follow the requirements below have chances of **not bein
    * Shell scrips (`.sh`, `.bash`)
  * The [EOL](https://en.wikipedia.org/wiki/Newline) (End-of-line) character for the file types below must be CRLF (\r\n)
    * Windows scripts (`.bat`, `.ps1`)
- * All files must end with the EOL character
+ * All files must end with their respective [EOL](https://en.wikipedia.org/wiki/Newline) character, as mentioned above
  * No trailing whitespaces and/or tabs
  * Blank lines are allowed, but be careful to not use more than 2 together
  * Indentation rules are not decided yet, use the one of the file you are editing
    * In case it's a new file, prefer 4 whitespaces over tabs
+   * [NEVER USE BOTH SPACES AND TABS, NEVER](http://imgur.com/VyMu86F)
 
 ## Work-flow recommendations
  * Get yourself comfortable with `git` from command-line, it allows you to do things that some GUIs can't
