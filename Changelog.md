@@ -1,4 +1,4 @@
-**v0.0.1:** (*Not finished yet*)
+**v0.1.0:** (*Work in progress*)
  * Implemented docker support
  * Refactored code
   * Ensure EOL consistency across files
