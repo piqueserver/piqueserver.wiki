@@ -3,6 +3,8 @@ Welcome to the piqueserver wiki!
 This wiki is still in a work-in-progress state, so there is a lot of missing information.<br>
 Also, piqueserver is undergoing development, so information might be outdated.
 
+The [PySpades wiki](https://github.com/infogulch/pyspades/wiki) has some legacy information that might be helpful.
+
 ## About the project
  * [[Roadmap]]
  * [[Changelog]]
