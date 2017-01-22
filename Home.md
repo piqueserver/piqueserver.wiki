@@ -25,7 +25,6 @@ The [PySpades wiki](https://github.com/infogulch/pyspades/wiki) has some legacy 
 
 ## Technical details
  * [[Technical details: Pyenet merge]]
- * [[Technical details: Enet]]
  * [[Technical details: Aimbot detection]]
  * [[Technical details: AoS 0.75 protocol]]
 
