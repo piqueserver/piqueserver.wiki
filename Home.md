@@ -24,7 +24,6 @@ The [PySpades wiki](https://github.com/infogulch/pyspades/wiki) has some legacy 
  * [aos-to-address](https://noway421.github.io/aos-to-address/) by noway421 - Convert AoS URIs to their respective IP addresses
 
 ## Technical details
- * [[Technical details: Pyenet merge]]
  * [[Technical details: Aimbot detection]]
  * [[Technical details: AoS 0.75 protocol]]
 
