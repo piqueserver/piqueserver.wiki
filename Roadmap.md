@@ -1,8 +1,5 @@
-See also: [Projects](https://github.com/piqueserver/piqueserver/projects)
+This page is effectively abandoned for now.
 
-**Someday:**
- * 0.76 support
- * Linux packaging (.deb and AUR)
+Please use our [issue tracker milestones](https://github.com/piqueserver/piqueserver/milestones) instead.
 
-**Maybe someday:** (aka Suggestion box)<br>
- * Handshake for extended 0.75 support between client and server, enabling more features?
+And for undecided issues, our [Backlog project](https://github.com/piqueserver/piqueserver/projects/2)
