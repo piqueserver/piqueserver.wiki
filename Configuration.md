@@ -1,149 +1,163 @@
-Example `config.json`
-```
-{
-    "name" : "piqueserver instance",
-    "motd" : [
-        "Welcome to %(server_name)s",
-        "Map: %(map_name)s by %(map_author)s",
-        "Game mode: %(game_mode)s",
-        "Server powered by piqueserver and buildandshoot.com"
-    ],
-    "help" : [
-        "Server name: %(server_name)s",
-        "Map: %(map_name)s by %(map_author)s",
-        "Game mode: %(game_mode)s",
-        "/STREAK    Shows how many kills in a row you got without dying",
-        "/INTEL     Tells you who's got the enemy intel",
-        "/VOTEKICK  Start a vote to temporarily ban a disruptive player",
-        "/TIME      Remaining time until forced map reset"
-    ],
-    "tips" : [
-        "You are playing %(game_mode)s on %(server_name)s",
-        "Type /help for info & commands"
-    ],
-    "tip_frequency" : 5,
-    "rules" : [
-        "Cheating isn't welcome. Griefing is frowned upon. Have fun!"
-    ],
-    "master" : false,
-    "max_players" : 32,
-    "max_connections_per_ip" : 3,
-    "port" : 32887,
-    "network_interface" : "",
+## Config.json
 
-    "game_mode" : "ctf",
-    "cap_limit" : 10,
-    "default_time_limit" : 120,
-    "advance_on_win" : true,
-    "maps" : ["classicgen", "random"],
-    "random_rotation" : false,
+( Modified slightly from the [pyspades wiki page](https://github.com/infogulch/pyspades/wiki/Config-Dot-Txt). )
 
-    "respawn_time" : 16,
-    "respawn_waves" : true,
-    "friendly_fire" : "on_grief",
-    "grief_friendly_fire_time" : 5,
-    "spade_teamkills_on_grief" : false,
-    "balanced_teams" : 2,
-    "teamswitch_interval" : 0,
+`config.json`, the main server configuration file, is a text file in [JSON](http://www.json.org/) format. You can edit it with any text editor such as Notepad++, nano, gedit, vim, emacs...
 
-    "speedhack_detect" : false,
-    "votekick_percentage" : 35,
-    "votekick_ban_duration" : 30,
-    "votekick_public_votes" : true,
-    "votemap_public_votes" : true,
-    "votemap_extension_time" : 15,
-    "votemap_player_driven" : false,
-    "votemap_autoschedule" : false,
-    "votemap_time" : 120,
-    "votemap_percentage" : 80,
+Warning to new users: do not use office software such as Microsoft Word or Libreoffice for editing, since they don't
+like plain text files, and using Notepad on Windows is _not recommended_ (it messes with the formatting, and will
+probably display in one long line of text).
 
-    "melee_damage" : 80,
-    "fall_damage" : true,
-    "user_blocks_only" : false,
-    "set_god_build" : false,
-    "server_prefix" : "",
-    "time_announcements" : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 30, 60, 120, 180,
-                            240, 300, 600, 900, 1200, 1800, 2400, 3000],
-    "login_retries" : 3,
-    "default_ban_duration" : 1440,
+The default configuration will include a working example `config.json` to use as a base for working off.
 
-    "logfile" : "./logs/log.txt",
-    "rotate_daily" : true,
-    "debug_log" : false,
-    "profile" : false,
+In the JSON format, each parameter contains a key name (for example "name", "map", or "max_players") followed by the data, followed by a comma at the end. So a single entry looks like this
 
-    "team1" : {
-        "name" : "Blue",
-        "color" : [0, 0, 255]
-    },
-    "team2" : {
-        "name" : "Green",
-        "color" : [0, 255, 0]
-    },
-   "passwords" : {
-        "admin" : ["adminpass1", "adminpass2", "adminpass3"],
-        "moderator" : ["modpass"],
-        "guard" : ["guardpass"],
-        "trusted" : ["trustedpass"]
-    },
-    "rights" : {
-        "moderator" : ["advance", "cancel", "dban", "fog", "from", "goto", "hackinfo", "hban", "invisible", "ip", "kick", "kickafk", "kill", "map", "master", "move", "mute", "resetgame", "switch", "teleport", "teleport_other", "tpsilent", "togglebuild", "togglekill", "togglevotekick", "trust", "undoban", "unmute", "unstick", "where", "whowas"],
-        "guard" : ["cancel", "fog", "from", "goto", "hackinfo", "hban", "ip", "kick", "kickafk", "kill", "move", "mute", "switch", "teleport", "teleport_other", "togglebuild", "togglekill", "togglevotekick", "trust", "unmute", "unstick", "where", "whowas"]
-    },
-    "ssh" : {
-        "enabled" : false,
-        "port" : 32887,
-        "users" : {
-            "user" : "ssh_pass_change_this"
-        }
-    },
-    "status_server" : {
-        "enabled" : true,
-        "port" : 32886,
-        "logging" : true
-    },
-    "ban_publish" : {
-        "enabled" : false,
-        "port" : 32885
-    },
-    "ban_subscribe" : {
-        "enabled" : true,
-        "urls" : [
-            ["http://www.blacklist.spadille.net/subscribe.json", []]
-        ]
-    },
-    "irc" : {
-        "enabled" : false,
-        "nickname" : "piqueserver",
-        "username" : "piqueserver",
-        "realname" : "piqueserver",
-        "server" : "irc.quakenet.org",
-        "port" : 6667,
-        "channel" : "#MyServerChannel",
-        "password" : "",
-        "commandprefix" : "!",
-        "chatprefix" : "."
-    },
-    "scripts" : [
-        "rollback",
-        "protect",
-        "map_extensions",
-        "disco",
-        "votekick",
-        "trusted",
-        "ratio",
-        "passreload",
-        "blockinfo",
-        "bugfix",
-        "fbpatch",
-        "afk"
-    ],
+    "name" : "pyspades server",
 
-    "squad_respawn_time" : 32,
-    "squad_size" : 4,
-    "auto_squad" : false,
-    "load_saved_map" : false,
-    "rollback_on_game_end" : false,
-    "afk_time_limit" : 30
-}
-```
+Make sure to have exactly one comma at the end of every entry except the last. *If you have a missing comma in the middle, multiple commas, or an extra comma at the end, piqueserver will be unable to read the config and give tons of error messages when you run it.* It will try to give you an indication in the message of what and where the problem is though, so don't panic!
+
+So here is an explanation of each paramater in the config file:
+
+
+### name
+
+This is the name of the server given to the server browser(the AoS play page, 50D, Spadille, etc.) It is also accessible in the MOTD text with the keyword :
+
+    %(server_name)s
+
+### motd
+
+This text is the "message of the day," shown when players join the game. 
+Each comma-separated line corresponds to a line shown in the in-game chat.
+
+           "Welcome to %(server_name)s! See /help for commands.",
+            "Map is %(map_name)s by %(map_author)s.",
+            "(server powered by pyspades)"
+
+Each of the special keywords (**%(server_name)s** etc.) corresponds to other parameters(server name, the map title and author).
+
+### help
+
+This is the text shown by the /help command. If not defined, /help will just display a list of the available commands.
+
+### rules
+
+This is the text shown by the /rules command.
+
+### tips
+
+A line picked at random from this text will be shown every tip_frequency minutes.
+
+### tip_frequency
+
+How often the tip will be shown, in minutes. 0 means no tips. Default 5.
+
+### max_players
+
+The maximum number of players on the server. Don't go over 32 players; the AoS client is not designed to support more. Default 32.
+
+### max_connections_per_ip
+
+Limits how many players can connect from the same IP address. 0 disables this limit. Default 0.
+
+### cap_limit
+
+The number of intel captures before the game is won. Default 10.
+
+### map
+
+The name of a map to play, without the ".vxl" extension. The VXL files are stored in **<pyspades root>/maps**. If there is a .txt file with the same name it will be used to provide a title, author, and map metadata.
+
+pyspades has a random map generator which can be accessed with the map name "random".
+
+### respawn_time
+
+The number of seconds before a player respawns. Default 5.
+
+### master
+
+'true' allows your server to connect to the master server and be shown on server browsers. 'false' disables this, if you want a private game.
+
+### friendly_fire
+
+true (without quotes) enables friendly fire.
+false (without quotes) disables friendly fire.
+"on_grief" (with quotes) emulates vanilla AoS behavior: friendly fire is on after block destruction.
+
+### grief_friendly_fire_time
+
+The number of seconds a player is vulnerable to friendly fire in "on_grief" mode.
+
+### teamswitch_interval
+
+Forces players to wait a number of minutes before being able to switch back again after they switched teams.
+
+0 disables the cooldown.
+"never" completely disables team switching, and you only get to pick a team when you join.
+
+### passwords
+
+User accounts and their associated passwords. When playing, a player may log into an account by typing 
+
+    /login <password> 
+
+Pyspades provides two types of accounts currently: "admin" and "trusted". Each account can have a list of passwords:
+
+    "admin" : ["password","sesame","watermelon"],
+    "trusted" : ["semisecret","coolness"]
+
+You can use different passwords for different people, so that the server may be easily secured if one of them turns rogue or loses the password.
+
+The admin account can use all the admin commands and is safe from votekicking. Trusted users cannot be votekicked, but do not have any other powers.
+
+### scripts
+
+Pyspades ships with a set of scripts you can use to customize the features of your server. They are loaded in order, "on top of" each other.
+
+See [[Scripts]] for more.
+
+### ssh
+
+This controls [ssh](http://en.wikipedia.org/wiki/Secure_Shell) access to the server.
+
+### status_server
+
+This enables functionality that returns game status(players, teams, scores, etc.) as JSON data when an HTTP GET is requested.
+
+### server_prefix
+
+When the server sends messages to users, the message is prefixed with the characters in server_prefix.
+
+### user_blocks_only
+
+Controls whether users can affect the map's initial blocks.
+
+### logfile
+
+The file where the server log is recorded.
+
+### balanced_teams
+
+If 0, any permutation of teams is allowed. If 1 or greater, team balance is enforced with the algorithm:
+
+    abs(green_team_players - blue_team_players) <= balanced_teams
+
+### login_retries
+
+The number of /login attempts allowed before users are auto-kicked. Default 3.
+
+### votekick_percentage
+
+The required votes to succesfully votekick a player, as a percentage of the total amount of players in the server. Default 25 (percent).
+
+### votekick_ban_duration
+
+The duration in minutes of a sucessful votekick ban. 0 means votekicks will only kick and not ban.
+
+### irc
+
+Enables an IRC chatbot that reports server events in the given channel.
+
+### rollback_on_game_end
+
+If true and the rollback script is included, when a match ends (cap limit hit) a rollback of the entire map automatically begins, restoring it to its original state.
