@@ -1,22 +1,27 @@
 ## Config directory structure
 
-```
-.
-├── config.json                 # default config file if no file specified on command line
-├── logs                        # logs directory
-│   └── log.txt                 #  default server logfile
-├── maps                        # maps in .txt generate script form or .vxl data
-│   ├── classicgen.txt          #  includes a couple of simple maps - add any maps you want to use here
-│   └── ...
-└── scripts                     # contains all scripts and extensions - load by adding name to script list in config
-    ├── __init__.py             #  don't delete this - needed so python can import scripts for this directory
-    ├── afk.py                  #  huge number of scripts included - see each file for more information, instructions, and attributions
-    ├── aimblock.py             #  place any other scripts you want to use in this directory
-    ├── aimbot2.py
-    ├── airstrike.py
-    ├── antijerk.py
-    ├── arena.py
-    ├── autohelp.py
-    └── ...
-```
+The configuration directory follows a strict structure.
 
+By default the configuration directory lives at `$XDG_CONFIG_DIR/piqueserver/` with a fallback to `$HOME/.config/piqueserver/`.
+
+### config.json
+
+The main configuration file. By default piqueserver will look for `config.json` in the config directory. This can be overridden by the `-c` command line option.
+
+### logs/
+
+This directory contains logs output by the server. Currently the main server logfile is `logs/log.txt`.
+
+### maps/
+
+Any map files should be stored in here. Where a map is specified by name in `config.json`, the server will look for a `txt` or `vxl` file with that name.
+
+### scripts/
+
+All scripts should be stored in this directory. The server will load any scripts listed in `config.json` by name from here. For example, if `"votekick"` is listed in the `"scripts"` array, then `scripts/votekick.py` will be loaded.
+
+There will be a lot of scripts included by default with piqueserver (and copied into that directory if you run `piqueserver --copy-config`), and you can add whatever new scripts you want there too.
+
+### data/
+
+Various other data files are stored here. Currently it's only used for the geoip data file required by the `from` command in-game.
