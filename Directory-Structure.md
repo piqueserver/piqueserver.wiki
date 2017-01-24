@@ -8,6 +8,10 @@ By default the configuration directory lives at `$XDG_CONFIG_DIR/piqueserver/` w
 
 The main configuration file. By default piqueserver will look for `config.json` in the config directory. This can be overridden by the `-c` command line option.
 
+### README.md
+
+A markdown formatted (plain text) file with a short explanation of the layout of the config directory. Not required, but may contain some useful information for quick reference. This is copied here by default by `piqueserver --copy-config`.
+ 
 ### logs/
 
 This directory contains logs output by the server. Currently the main server logfile is `logs/log.txt`.
