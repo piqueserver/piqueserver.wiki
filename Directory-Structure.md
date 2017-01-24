@@ -2,7 +2,7 @@
 
 The configuration directory follows a strict structure.
 
-By default the configuration directory lives at `$XDG_CONFIG_DIR/piqueserver/` with a fallback to `$HOME/.config/piqueserver/`.
+By default the configuration directory lives at `$XDG_CONFIG_DIR/piqueserver/` with a fallback to `$HOME/.config/piqueserver/`. What follows is an explanation of each file or subdirectory:
 
 ### config.json
 
