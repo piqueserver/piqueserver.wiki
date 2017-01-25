@@ -41,3 +41,9 @@ Specifies the directory to use for its configuration. Defaults to `$XDG_CONFIG_D
 ### `--copy-config`
 
 Copies the included example configuration directory to the default configuration directory, or to the location specified by `--config-dir`. Will create the directory if it doesn't exist, and will not copy if the directory already exists to avoid overwriting existing config.
+
+### `-j` or `--json-parameters`
+
+Example: `piqueserver -j '{"profile":true}'`
+
+Takes the json object and uses it to override fields from the json configuration file. Useful for testing out a quick change where you don't want to edit `config.json`.
