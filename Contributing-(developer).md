@@ -1,4 +1,4 @@
-This is the developer guide for contributing to spades-server.
+This is the developer guide for contributing to piqueserver.
 
 ## Requirements
 Any code which does not follow the requirements below have chances of **not being accepted** into the `master` branch until modified to comply with them. You may submit code which does not comply with the requirements and leave for a maintainer to fix them, but it's considered bad practice.
