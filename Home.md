@@ -17,6 +17,7 @@ The [PySpades wiki](https://github.com/infogulch/pyspades/wiki) has some legacy 
  * [[Configuration]] 
  * [[Scripts]]
  * [[Scripting APIs]]
+ * [[Porting Scripts]]
  * [[Command-line arguments]]
  * [[Docker]]
 
