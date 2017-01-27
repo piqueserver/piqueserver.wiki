@@ -30,3 +30,7 @@ map_dir = os.path.join(cfg.config_dir, 'maps')
 Many previously global constants have now been moved to `feature_server/cfg.py` for global access to the `cfg` module containing current settings.
 For example, you can access the entire `config.json` dictionary object with `cfg.config`.
 Future work on Piqueserver will include documenting useful values stored in `cfg` to help with script writing.
+
+## Feedback and Support
+
+If you have any feedback, comments, feature suggestions, or would like any help with scripts and piqueserver, please feel free to open a new issue on Github! 😄 
