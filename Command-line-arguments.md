@@ -1,9 +1,9 @@
 ## view of help output
 
 ```
-$ piqueserver --help                                                                                                                                                                                      master 
+$ piqueserver --help
 usage: piqueserver [-h] [-c CONFIG_FILE] [-j JSON_PARAMETERS] [-d CONFIG_DIR]
-                   [--copy-config]
+                   [--copy-config] [--update-geoip]
 
 piqueserver is an open-source Python server implementation for the voxel-based
 game "Ace of Spades".
@@ -11,17 +11,18 @@ game "Ace of Spades".
 optional arguments:
   -h, --help            show this help message and exit
   -c CONFIG_FILE, --config-file CONFIG_FILE
-                        specify alternate config file (relative to config dir
-                        if relative path)
+                        specify the config file - default is "config.json" in
+                        the config dir
   -j JSON_PARAMETERS, --json-parameters JSON_PARAMETERS
-                        add extra json parameters, overwriting that in config
-                        file
+                        add extra json parameters (overrides the ones present
+                        in the config file)
   -d CONFIG_DIR, --config-dir CONFIG_DIR
-                        the directory which contains maps, scripts, etc (in
-                        correctly named subdirs) - default is
+                        specify the directory which contains maps, scripts,
+                        etc (in correctly named subdirs) - default is
                         ~/.config/piqueserver
-  --copy-config         copies the default/example config to the default
+  --copy-config         copies the default/example config dir to its default
                         location or as specified by "-d"
+  --update-geoip        download the latest geoip database                                                                                                                                                                                     
 ```
 
 ## explanation
@@ -47,3 +48,7 @@ Copies the included example configuration directory to the default configuration
 Example: `piqueserver -j '{"profile":true}'`
 
 Takes the json object and uses it to override fields from the json configuration file. Useful for testing out a quick change where you don't want to edit `config.json`.
+
+### `--update-geoip`
+
+Downloads the latest data file containing geoip data into `data/GeoLiteCity.dat` in the configuration directory. This data file is required for the `from` command to work in-game.
