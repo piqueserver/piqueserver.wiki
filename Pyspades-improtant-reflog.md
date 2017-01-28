@@ -14,3 +14,5 @@ https://github.com/Ericson2314/pysnip - some extra interesting additions here an
 
 https://github.com/10se1ucgo/PySnip1.0 - aos 1.0 implementation on top of pysnip
 
+things worth checking: bots from infogulch, lensmans changes
+
