@@ -20,7 +20,7 @@ Any code which does not follow the requirements below have chances of **not bein
  * Get yourself comfortable with `git` from command-line, it allows you to do things that some GUIs can't
  * Follow the below instructions for commit messages
    * No more than 70 characters of length
-   * Start with capital letter
+   * Start with a lower case letter
    * Describe an action, in imperative form
-   * **e.g.:** `Implement anti-cheating optimizations`
+   * **e.g.:** `implement anti-cheating optimizations`
    * See also: [Closing issues via commit messages](https://help.github.com/articles/closing-issues-via-commit-messages/)
