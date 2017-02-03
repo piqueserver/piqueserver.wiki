@@ -20,6 +20,7 @@ The [PySpades wiki](https://github.com/infogulch/pyspades/wiki) has some legacy 
  * [[Porting Scripts]]
  * [[Command-line arguments]]
  * [[Docker]]
+ * [[Firewall Configuration]]
 
 ## External tools
  * [aos-to-address](https://noway421.github.io/aos-to-address/) by noway421 - Convert AoS URIs to their respective IP addresses
