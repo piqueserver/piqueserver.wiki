@@ -134,7 +134,7 @@ Controls whether users can affect the map's initial blocks.
 
 ### logfile
 
-The file where the server log is recorded.
+The file where the server log is recorded. Relative paths are resolved relative to the configuration directory. For example if the logfile is `./logs/log.txt`, this will be in the `logs` subdirectory of the config directory.
 
 ### balanced_teams
 
