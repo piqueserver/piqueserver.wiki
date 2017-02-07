@@ -37,7 +37,7 @@ Takes a parameter which is the path to the desired configuration file. Defaults 
 
 ### `-d` or `--config-dir`
 
-Specifies the directory to use for its configuration. Defaults to `$XDG_CONFIG_DIR/piqueserver/` or `$HOME/.config/piqueserver/` if the former environment variable isn't set. This directory is also used by `--copy-config` as the target directory for copying the example configuration, as well as the base path when giving a relative path to `--config-file`.
+Specifies the directory to use for its configuration. Defaults to `$XDG_CONFIG_HOME/piqueserver/` or `$HOME/.config/piqueserver/` if the former environment variable isn't set. This directory is also used by `--copy-config` as the target directory for copying the example configuration, as well as the base path when giving a relative path to `--config-file`.
 
 ### `--copy-config`
 
