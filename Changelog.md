@@ -3,5 +3,9 @@
  * Refactored code
   * Ensure EOL consistency across files
   * Change file structure
-  * Remove most of trailing whitespaces and tabs
-  * Update copyright information (not done yet)
+    * `feature_server` folder is now called `piqueserver`
+    * `config.txt` file is now called `config.json`
+  * Remove trailing whitespaces and tabs
+ * Addition of new command-line options
+   * TODO
+ * [TODO] Moved maps and scripts to external repositories.
