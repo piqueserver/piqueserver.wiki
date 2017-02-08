@@ -2,11 +2,13 @@
 
 The configuration directory follows a strict structure.
 
-By default the configuration directory lives at `$XDG_CONFIG_HOME/piqueserver/` with a fallback to `$HOME/.config/piqueserver/`. What follows is an explanation of each file or subdirectory:
+By default the configuration directory lives at `$XDG_CONFIG_HOME/piqueserver/` with a fallback to `$HOME/.config/piqueserver/`, as specified by the [XDG Base Directory Specification](https://standards.freedesktop.org/basedir-spec/basedir-spec-latest.html). 
+
+What follows is an explanation of each file or subdirectory:
 
 ### config.json
 
-The main configuration file. By default piqueserver will look for `config.json` in the config directory. This can be overridden by the `-c` command line option.
+The main configuration file. By default piqueserver will look for `config.json` in the config directory. This can be overridden by the `-c` [command line option].
 
 ### README.md
 
