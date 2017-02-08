@@ -8,7 +8,7 @@ What follows is an explanation of each file or subdirectory:
 
 ### config.json
 
-The main configuration file. By default piqueserver will look for `config.json` in the config directory. This can be overridden by the `-c` [command line option].
+The main configuration file. By default piqueserver will look for `config.json` in the config directory. This can be overridden by the [`-c` command line option](https://github.com/piqueserver/piqueserver/wiki/Command-line-arguments#-c-or---config-file).
 
 ### README.md
 
