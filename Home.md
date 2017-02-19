@@ -23,7 +23,7 @@ The [PySpades wiki](https://github.com/infogulch/pyspades/wiki) has some legacy 
  * [[Firewall Configuration]]
 
 ## External tools
- * [aos-to-address](https://noway421.github.io/aos-to-address/) by noway421 - Convert AoS URIs to their respective IP addresses
+ * [aos-to-address](https://noway.github.io/aos-to-address/) by noway421 - Convert AoS URIs to their respective IP addresses
 
 ## Technical details
  * [[Technical details: Aimbot detection]]
