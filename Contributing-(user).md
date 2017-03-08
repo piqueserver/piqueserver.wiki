@@ -6,7 +6,7 @@ If you come across any issues, or have feature suggestions you would like to see
 **Pro tip:** Before reporting your problem, check if the [[Known issues]] page doesn't have an solution for it already.
 
 ## Reporting bugs
-When reporting bugs, please be as clear and detailed as possible. This was, we can work faster by saving time that would otherwise be spent asking questions and waiting between responses.
+When reporting bugs, please be as clear and detailed as possible. This way, we can work faster by saving time that would otherwise be spent asking questions and waiting between responses.
 
 Common relevant information include:
  * Operating System (Windows, Mac OS X, GNU/Linux *distro*)
