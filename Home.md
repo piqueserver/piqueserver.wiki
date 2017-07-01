@@ -27,7 +27,7 @@ The [PySpades wiki](https://github.com/infogulch/pyspades/wiki) has some legacy 
 
 ## Technical details
  * [[Technical details: Aimbot detection]]
- * [[Technical details: AoS 0.75 protocol]]
+ * [Technical details: AoS 0.75 protocol(https://piqueserver.github.io/aosprotocol/)
  * [[Pyspades important reflog]]
 
 ## Contributing
