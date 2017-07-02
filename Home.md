@@ -21,13 +21,14 @@ The [PySpades wiki](https://github.com/infogulch/pyspades/wiki) has some legacy 
  * [[Command-line arguments]]
  * [[Docker]]
  * [[Firewall Configuration]]
+ * [[How to test the classic client on linux]]
 
 ## External tools
  * [aos-to-address](https://noway.github.io/aos-to-address/) by noway421 - Convert AoS URIs to their respective IP addresses
 
 ## Technical details
  * [[Technical details: Aimbot detection]]
- * [Technical details: AoS 0.75 protocol(https://piqueserver.github.io/aosprotocol/)
+ * [Technical details: AoS 0.75 protocol](https://piqueserver.github.io/aosprotocol/)
  * [[Pyspades important reflog]]
 
 ## Contributing
