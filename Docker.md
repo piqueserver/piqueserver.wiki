@@ -2,7 +2,7 @@
 
 Targeted towards production deployments.
 
-###Usage:
+### Usage:
 
 1. Make changes of your wish to config and user scripts. 
  - Or don't do any changes at all, the server runs from fresh build just fine
@@ -14,6 +14,6 @@ Targeted towards production deployments.
 5. Connect to `aos://127.0.0.1:PORT` and enjoy
 6. When you are done, `docker kill spades-server-1 && docker rm spades-server-1`
 
-###Notes:
+### Notes:
 - A development friendly version docker image is planned to be added
 - An Official docker image is planned to be added too.
