@@ -4,6 +4,8 @@ The configuration directory follows a strict structure.
 
 By default the configuration directory lives at `$XDG_CONFIG_HOME/piqueserver/` with a fallback to `$HOME/.config/piqueserver/`, as specified by the [XDG Base Directory Specification](https://standards.freedesktop.org/basedir-spec/basedir-spec-latest.html). 
 
+This can be overridden by the `-d` command line option.
+
 What follows is an explanation of each file or subdirectory:
 
 ### config.json
