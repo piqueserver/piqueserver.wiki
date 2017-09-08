@@ -7,7 +7,6 @@ The [PySpades wiki](https://github.com/infogulch/pyspades/wiki) has some legacy 
 
 ## About the project
  * [[Roadmap]]
- * [[Changelog]]
  * [[Known issues]]
  * [[License]]
 
