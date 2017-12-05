@@ -13,7 +13,7 @@ import map
 import cfg
 ```
 
-could be replaced with:
+should be replaced with:
 
 ```
 from piqueserver.commands import name, add
