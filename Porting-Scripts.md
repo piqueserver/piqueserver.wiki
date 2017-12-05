@@ -5,15 +5,21 @@ Never fear! The piqueserver team has avoided breaking changes regarding scripts 
 
 ## Importing feature_server modules
 
-Piqueserver is now installed for running with `pip` or `python setup.py install`, and now the preferred method of importing its modules from scripts needs to include the `piqueserver` package name. For example:
+Piqueserver is now installed for running with `pip` or `python setup.py install`, and now the preferred method of importing its modules from scripts needs to include the `piqueserver` package name. For example the following:
+
+```
+from commands import name, add
+import map
+import cfg
+```
+
+could be replaced with:
 
 ```
 from piqueserver.commands import name, add
-import piqueserver.map
+import piqueserver.map as Map
 from piqueserver import cfg
 ```
-
-Note that for now, for more backwards compatibility and to help get current scripts working quicker, the old method of importing modules directly (like `from commands import name` or `import map`) will still work, but is deprecated and likely to be removed in future releases.
 
 
 ## map.DEFAULT_LOAD_DIR and other constants
