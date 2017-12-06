@@ -18,11 +18,11 @@ Any code which does not follow the requirements below have chances of **not bein
 
 ## Work-flow recommendations
  * Get yourself comfortable with `git` from command-line, it allows you to do things that some GUIs can't
- * Follow the below instructions for commit messages
+ * Follow the below instructions for commit summaries (a.k.a. the first line)
    * No more than 70 characters of length
    * Describe an action, in imperative form
    * **e.g.:** `implement anti-cheating optimizations`
-   * See also: [Closing issues via commit messages](https://help.github.com/articles/closing-issues-via-commit-messages/)
+ * See also: [Closing issues via commit messages](https://help.github.com/articles/closing-issues-via-commit-messages/)
 
 ## Finding history
 Although piqueserver code is based on PySnip and does contain its commits, it's not possible to see them in the GitHub web interface or *gitk* **by default**, due to [a commit](https://github.com/piqueserver/piqueserver/commit/487515b235cbfcbb87bd774781128c2eea39d2a5) in the early days of piqueserver that made the imported files be treated as new ones.
