@@ -13,6 +13,7 @@ The [PySpades wiki](https://github.com/infogulch/pyspades/wiki) has some legacy 
 ## General information
  * [[Installation]]
  * [[Directory Structure]]
+ * [[Commands]]
  * [[Configuration]] 
  * [[Scripts]]
  * [[Scripting APIs]]
