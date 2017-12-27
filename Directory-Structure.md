@@ -30,6 +30,10 @@ All scripts should be stored in this directory. The server will load any scripts
 
 There will be a lot of scripts included by default with piqueserver (and copied into that directory if you run `piqueserver --copy-config`), and you can add whatever new scripts you want there too.
 
+### game_modes/
+
+Scripts that are specifically game modes will be stored here.
+
 ### data/
 
 Various other data files are stored here. Currently it's only used for the geoip data file required by the `from` command in-game.
