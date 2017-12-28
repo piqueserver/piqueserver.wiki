@@ -78,6 +78,12 @@ The number of seconds before a player respawns. Default 5.
 
 'true' allows your server to connect to the master server and be shown on server browsers. 'false' disables this, if you want a private game.
 
+### ip_getter
+
+Optional string defining a custom url to use to find the server's public ip address. Eg. `"ip_getter": "https://api.ipify.org"`.
+
+Note: this url must return solely the ip address in the response body.
+
 ### friendly_fire
 
 true (without quotes) enables friendly fire.
