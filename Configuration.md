@@ -80,7 +80,7 @@ The number of seconds before a player respawns. Default 5.
 
 ### ip_getter
 
-Optional string defining a custom url to use to find the server's public ip address. Eg. `"ip_getter": "https://api.ipify.org"`.
+Optional setting defining a custom url to use to find the server's public ip address. Eg. `"ip_getter": "https://api.ipify.org"`. If this is set to an empty string, IP getting is disabled.
 
 Note: this url must return solely the ip address in the response body.
 
