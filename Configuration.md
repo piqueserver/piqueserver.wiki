@@ -64,11 +64,6 @@ Limits how many players can connect from the same IP address. 0 disables this li
 
 The number of intel captures before the game is won. Default 10.
 
-### map
-
-The name of a map to play, without the ".vxl" extension. The VXL files are stored in **<pyspades root>/maps**. If there is a .txt file with the same name it will be used to provide a title, author, and map metadata.
-
-pyspades has a random map generator which can be accessed with the map name "random".
 
 ### respawn_time
 
