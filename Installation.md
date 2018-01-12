@@ -9,6 +9,8 @@ pip install piqueserver
 ## Darwin and Linux
 ### manually from git with virtualenv
 
+TODO: add note about needing python3-dev
+
 ```
 git clone https://github.com/piqueserver/piqueserver
 virtualenv -p python3 venv # replace python3 with python2 if you wish to use python2
