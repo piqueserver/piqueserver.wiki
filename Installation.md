@@ -1,18 +1,17 @@
-**Note:** piqueserver requires Python 2.7 and `virtualenv`!
+**Note:** piqueserver requires Python 2.7 or 3.4+ (recommended)!
 
-## Darwin and Linux
-
-### using pip
+### using pip (all platforms)
 
 ```
 pip install piqueserver
 ```
 
-### manually from git
+## Darwin and Linux
+### manually from git with virtualenv
 
 ```
 git clone https://github.com/piqueserver/piqueserver
-virtualenv -p python2 venv
+virtualenv -p python3 venv # replace python3 with python2 if you wish to use python2
 source venv/bin/activate
 pip install -r requirements.txt
 python setup.py install
@@ -33,13 +32,13 @@ pacaur -y piqueserver-git
 
 ## Windows Vista and later
 
-**Note:** You will have to download the [Visual C++ compiler for Python 2.7](http://www.microsoft.com/en-us/download/details.aspx?id=44266)
+**Note:** Python 2 is not supported on Windows and you will have to install Visual Studio Community (6GB).
 
+NOTE: these instructions below are out of date
 ```
 virtualenv -p C:\Python27\python.exe venv
 .\venv\Scripts\activate
 pip install -r requirements.txt
-# not working yet :(
 python setup.py install
 
 deactivate
