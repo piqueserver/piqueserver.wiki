@@ -3,7 +3,7 @@
 ### using pip (all platforms)
 
 ```
-pip install piqueserver
+pip3 install piqueserver # use `pip` or `pip2` to install for python2
 ```
 
 ## Darwin and Linux
