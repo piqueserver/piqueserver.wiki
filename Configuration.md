@@ -3,13 +3,12 @@
 ( Modified slightly from the [pyspades wiki page](https://github.com/infogulch/pyspades/wiki/Config-Dot-Txt). )
 
 `config.toml`, the main server configuration file, is a text file in [TOML](https://github.com/toml-lang/toml) format. You can edit it with any text editor such as Notepad++, nano, gedit, vim, emacs...
-Configuration files can also be read in json format but this is depreciated, please use config.toml instead.
+Until version 1.0.0 (currently not released), this configuration file was in JSON format. These files can still be used, however existing files should be migrated as soon as possible.
 
 Warning to new users: do not use office software such as Microsoft Word or Libreoffice for editing, since they don't
-like plain text files, and using Notepad on Windows is _not recommended_ (it messes with the formatting, and will
-probably display in one long line of text).
+like plain text files. Using Windows Notepad on is _not recommended_, as it will display the file improperly.
 
-The default configuration will include a working example `config.json` to use as a base for working off.
+The default configuration contained a working example `config.json` to use as a base for working off.
 
 In the JSON format, each parameter contains a key name (for example "name", "map", or "max_players") followed by the data, followed by a comma at the end. So a single entry looks like this
 
@@ -17,7 +16,7 @@ In the JSON format, each parameter contains a key name (for example "name", "map
 
 Make sure to have exactly one comma at the end of every entry except the last. *If you have a missing comma in the middle, multiple commas, or an extra comma at the end, piqueserver will be unable to read the config and give tons of error messages when you run it.* It will try to give you an indication in the message of what and where the problem is though, so don't panic!
 
-So here is an explanation of each paramater in the config file:
+So here is an explanation of each parameters in the config file:
 
 
 ### name
