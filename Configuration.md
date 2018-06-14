@@ -2,7 +2,8 @@
 
 ( Modified slightly from the [pyspades wiki page](https://github.com/infogulch/pyspades/wiki/Config-Dot-Txt). )
 
-`config.json`, the main server configuration file, is a text file in [JSON](http://www.json.org/) format. You can edit it with any text editor such as Notepad++, nano, gedit, vim, emacs...
+`config.toml`, the main server configuration file, is a text file in [TOML](https://github.com/toml-lang/toml) format. You can edit it with any text editor such as Notepad++, nano, gedit, vim, emacs...
+Configuration files can also be read in json format but this is depreciated, please use config.toml instead.
 
 Warning to new users: do not use office software such as Microsoft Word or Libreoffice for editing, since they don't
 like plain text files, and using Notepad on Windows is _not recommended_ (it messes with the formatting, and will
