@@ -1,4 +1,4 @@
-## `python:2.7-alpine`-based Docker image
+## `python:3.6-alpine`-based Docker image
 
 Targeted towards production deployments.
 
