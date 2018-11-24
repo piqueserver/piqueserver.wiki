@@ -1,14 +1,9 @@
-Welcome to the piqueserver wiki!
+# WARNING
+**THE WIKI IS BEING MOVED TO [READTHEDOCS](https://piqueserver.readthedocs.io)!!
 
-This wiki is still in a work-in-progress state, so there is a lot of missing information.<br>
-Also, piqueserver is undergoing development, so information might be outdated.
+All information present here is there because it still has to be moved. 
 
 The [PySpades wiki](https://github.com/infogulch/pyspades/wiki) has some legacy information that might be helpful.
-
-## About the project
- * [[Roadmap]]
- * [[Known issues]]
- * [[License]]
 
 ## General information
  * [[Installation]]
@@ -30,8 +25,3 @@ The [PySpades wiki](https://github.com/infogulch/pyspades/wiki) has some legacy 
  * [[Technical details: Aimbot detection]]
  * [Technical details: AoS 0.75 protocol](https://piqueserver.github.io/aosprotocol/)
  * [[Pyspades important reflog]]
-
-## Contributing
- * [[Contributing (user)]]
- * [[Contributing (developer)]]
- * [[Contributing (translator)]]
